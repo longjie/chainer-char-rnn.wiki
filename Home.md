@@ -19,3 +19,14 @@ state: 各層(c1, h1, c2, h2)の状態を保存するVariable
 
 * predict: 順方向の評価
 sample.pyで使う
+
+# train.py
+* CharRNN (n_vocab, n_units)
+n_vocabは入力の数。
+* (optimizers.RMSprop)[http://docs.chainer.org/en/latest/reference/optimizers.html#chainer.optimizers.RMSprop)
+
+* load_data
+テキストファイルからdataset(文字数分のndarray, 各文字がintになってる)とwords(文字のリスト)とvocabulary(文字の種類)を返す。wordsは使ってない。
+
+*[model.collect_parameters()](http://docs.chainer.org/en/latest/reference/core/function_set.html#chainer.FunctionSet.collect_parameters)
+
